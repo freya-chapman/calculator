@@ -17,9 +17,10 @@ submit the final CI run as a separate PDF or screenshot.
 ## 1. Starting point and Git review
 
 - Starting commit: 743353c3be94075db122441eb61bc1c6d7c92591
-- Reused lab files, tests and examples: [identify and acknowledge]
-- Feature branch and PR: [name, URL and saved PR file in evidence/]
-- Self-review: [what you checked in the diff and the outcome]
+- Reused lab files, tests and examples: reused the files calculaor.py, 
+test_calculator.py and check.sh, run.sh
+- Feature branch and PR: coursework, URL and saved PR pending...
+- Self-review: pending step 4
 
 ## 2. Test failure, diagnosis and fix
 
