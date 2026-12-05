@@ -27,3 +27,7 @@ You do not need to implement or test these file-handling cases.
 
 Use different ordinary numeric values within the stated range in your tests.
 Do not change expected results to make an incorrect implementation pass.
+
+set up instrustions for the hooks:
+chmod +x hooks/pre-commit
+cp hooks/pre-commit .git/hooks/pre-commit
