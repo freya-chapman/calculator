@@ -15,7 +15,7 @@ def process_calculation(operation, a_text, b_text):
         if operation != "subtract":
             if operation != "multiply":
                 if operation != "divide":
-                    return ("ERROR", "", "UNKNOWN_OPERATION")
+                    return ("ERROR","", "UNKNOWN_OPERATION")
 
     try:
         a = float(a_text.strip())

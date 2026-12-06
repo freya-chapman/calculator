@@ -51,10 +51,14 @@ commit attempt has no new commit hash; identify its base commit and changes.
 ## 4. Native and container batch runs
 
 - Native normal/mixed runs: [commands and saved output/diagnostic paths]
-- Container build/run commands and image tag: [README reference or commands]
-- Input/output transfer: [how files enter and leave the container]
-- Mixed-run interpretation: [summary, one error and later successful records]
-- Python version and Docker environment: [what you used]
+- Container build/run commands and image tag: podman build -t batch-calculator -f Dockerfile . image tag: batch-calculator
+hash: 278757b325a08f22806299e0989305d8a0d41c68b4b7c1196af8c3661f3444de4
+- Input/output transfer: [/normal.cvs normal.expected.csv
+- Mixed-run interpretation: podman run --rm -v "$PWD:/app" batch-calculator python batch_runner.py data/mixed.csv mixed.expected.csv
+successful run
+- Python version and Docker environment: Python version: 3.12.3
+                                        Podman 4.93
+f90e18444225bed35bd3fc3335ba5e4e9d24ad41
 
 ## 5. Container checks in CI during development
 
